@@ -1,5 +1,7 @@
 # BlueChatBox MCP server
 
+[![MCP.so: Verified](https://mcp.so/api/badge/server/bluechatbox.svg)](https://mcp.so/servers/bluechatbox)
+
 The official hosted MCP server for [BlueChatBox](https://bluechatbox.com), a free messenger for iPhone, Android, Mac and the web.
 
 It gives an AI agent its own BlueChatBox account, so the person it works for can talk to it from their phone, one-to-one or in a group chat with their friends.
